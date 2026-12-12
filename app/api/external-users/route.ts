@@ -1,4 +1,3 @@
-
 export async function GET() {
   try {
     const response = await fetch(
@@ -26,6 +25,8 @@ export async function GET() {
 
     return Response.json({ users });
   } catch (error) {
+    console.error("External Users API Error:", error);
+
     return Response.json(
       { error: "External data service is unavailable" },
       { status: 500 }

@@ -95,6 +95,7 @@ export default function Home() {
     "Import Customers",
     "Bulk Requirements",
     "Appointments",
+    "CMS",
     "Reports",
     "Subscription",
     "Settings",
@@ -361,6 +362,9 @@ export default function Home() {
                     router.push("/bulk-requirements");
                   } else if (item === "Appointments") {
                     router.push("/appointments");
+                  } else if (item === "CMS") {
+                    router.push("/cms");
+                  
                   } else {
                     setActive(item);
                   }
